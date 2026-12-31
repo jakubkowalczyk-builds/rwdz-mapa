@@ -1,0 +1,46 @@
+
+services:
+  db:
+    image: postgis/postgis:15-3.3
+    container_name: rwdz_postgis
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?ustaw w .env}
+      POSTGRES_DB: rwdz_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    restart: unless-stopped
+    networks:
+      - rwdz
+
+  adminer:
+    image: adminer
+    restart: always
+    ports:
+      - "8078:8080"
+    networks:
+      - rwdz
+
+  frontend:
+    build:
+      context: ./rwdz-map
+      dockerfile: Dockerfile
+      args:
+        - NEXT_PUBLIC_MAPBOX_TOKEN=${NEXT_PUBLIC_MAPBOX_TOKEN}
+    container_name: rwdz_frontend
+    restart: always
+    ports:
+      - "3002:3000"
+    env_file:
+      - ./.env
+    depends_on:
+      - db
+
+volumes:
+  pg_data:
+
+networks:
+  rwdz:
+    driver: bridge

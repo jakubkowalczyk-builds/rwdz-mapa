@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# build output
+.next/
+out/
+build/
+
+# local env (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# local database / dumps
+pgdata/
+*.sql
+
+# local working data — full export is not part of the public repo
+pozwolenia_*.geojson
+!pozwolenia_probka.geojson
+
+# misc
+.idea/
+.DS_Store
+*.tsbuildinfo
+wynik_lodzkie.csv
