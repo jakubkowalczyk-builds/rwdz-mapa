@@ -24,6 +24,10 @@ którą widać poniżej.
 
 ![RWDZ Mapa — mapa cieplna wniosków o pozwolenie na budowę w województwie łódzkim](docs/screenshot-map.png)
 
+![Przybliżenie na Łódź — punkt pozwolenia z popupem szczegółów](docs/screenshot-detail.png)
+
+<sub>Po przybliżeniu mapa cieplna zamienia się w punkty; kliknięcie pokazuje numer wniosku, adres, opis inwestycji i datę wpływu.</sub>
+
 > Repozytorium zawiera deterministyczną próbkę co dziesiątego rekordu
 > (`rwdz-map/public/pozwolenia_probka.geojson`, 20 000 obiektów), żeby
 > aplikacja działała bez pełnego zbioru — szczegóły w sekcji

@@ -23,6 +23,10 @@ geocoding pipeline, the text categoriser, and the frontend you see below.
 
 ![RWDZ Mapa — heatmap of building permit applications across the Łódzkie voivodeship](docs/screenshot-map.png)
 
+![Zoomed into Łódź — a permit point with its details popup](docs/screenshot-detail.png)
+
+<sub>Zoomed in: the heatmap turns into individual permit points; clicking one shows the application number, address, investment description and filing date.</sub>
+
 > The repository ships a 20,000-feature deterministic sample
 > (`rwdz-map/public/pozwolenia_probka.geojson`) so the app runs without
 > the full dataset — see [Sample data](#sample-data).
