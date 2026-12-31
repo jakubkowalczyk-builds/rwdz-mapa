@@ -187,6 +187,7 @@ docs/                   zrzuty ekranu do README
 
 - Dane źródłowe: **GUNB — Rejestr Wniosków o Pozwolenie na Budowę (RWDZ)**,
   <https://gunb.gov.pl> / <https://e-budownictwo.gunb.gov.pl>.
+- Oficjalny dzienny eksport: ZIP-y CSV per województwo na <https://wyszukiwarka.gunb.gov.pl/pobranie.html> (`wynik_lodzkie.zip`, aktualizacja nocna, dane od 2016) — zbiór tutaj sięga 2014 i można go z niego odświeżać przyrostowo.
 - Działki ewidencyjne: **API GUGiK ULDK** (<https://uldk.gugik.pl>), fallback
   adresowy przez OpenStreetMap **Nominatim**.
 - **Licencja danych: TBD** — do potwierdzenia przed redystrybucją; sprawdź
